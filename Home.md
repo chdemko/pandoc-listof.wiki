@@ -1,4 +1,4 @@
-Each paragraph containing only a **listof-marker** will be replaced will be replaced by a list of link pointing to all `span` whose `id`
+Each paragraph containing only a **listof-marker** will be replaced by a list of link pointing to all `span` whose `id`
 is défined in the **listof-marker**
 
 The syntax for **listof-marker** is:
