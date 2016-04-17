@@ -122,6 +122,11 @@ This is the second exercise.
 This is the third exercise.
 ~~~
 
+In the preceding example:
+
+* `{exercise:1}` lists all spans whose identifier is prefixed by `exercise:` that belong to the first section.
+* `{exercise:2}` lists all spans whose identifier is prefixed by `exercise:` that belong to the second section.
+
 A **wildcard-sectioning** part is composed of a list of sharps separated by dots.
 
 [[images/wildcard-sectioning.png]]
@@ -134,22 +139,19 @@ Thus
 First Section
 =============
 
-List of exercises
------------------
+First subsection
+----------------
 
-{exercise:#}
+{exercise:#.#}
 
 <span id="exercise:1">**Exercise 1**</span>
 
 This is the first exercise.
 
-Second Section
-=============
-
-List of exercises
+Second subsection
 -----------------
 
-{exercise:#}
+{exercise:#.#}
 
 <span id="exercise:2">**Exercise 2**</span>
 
@@ -158,6 +160,22 @@ This is the second exercise.
 <span id="exercise:3">**Exercise 3**</span>
 
 This is the third exercise.
+
+Second Section
+=============
+
+First subsection
+----------------
+
+{exercise:#.#}
+
+<span id="exercise:4">**Exercise 4**</span>
+
+This is the fourth exercise.
+
+<span id="exercise:5">**Exercise 5**</span>
+
+This is the fifth exercise.
 ~~~
 
 will be rendered as
@@ -166,8 +184,8 @@ will be rendered as
 First Section
 =============
 
-List of exercises
------------------
+First subsection
+----------------
 
 -   [Exercise 1](#exercise:1)
 
@@ -175,10 +193,7 @@ List of exercises
 
 This is the first exercise.
 
-Second Section
-==============
-
-List of exercises
+Second subsection
 -----------------
 
 -   [Exercise 2](#exercise:2)
@@ -191,6 +206,23 @@ This is the second exercise.
 <span id="exercise:3">**Exercise 3**</span>
 
 This is the third exercise.
+
+Second Section
+==============
+
+First subsection
+----------------
+
+-   [Exercise 4](#exercise:4)
+-   [Exercise 5](#exercise:5)
+
+<span id="exercise:4">**Exercise 4**</span>
+
+This is the fourth exercise.
+
+<span id="exercise:5">**Exercise 5**</span>
+
+This is the fifth exercise.
 ~~~
 
 This filter can be efficiently combined with [pandoc-numbering](https://github.com/chdemko/pandoc-numbering).
