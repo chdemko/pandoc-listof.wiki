@@ -1,4 +1,4 @@
-Each paragraph containing only a **listof-marker** will be replaced by a list of link pointing to all `span` whose `id` is defined in the **listof-marker**
+Each paragraph containing only a **listof-marker** will be replaced by a list of links pointing to all `span` whose `id` is defined in the **listof-marker**
 
 The syntax for **listof-marker** is:
 
@@ -6,11 +6,9 @@ The syntax for **listof-marker** is:
 
 where:
 
-* **category** is a significant text (i.e. `Exercise`)
-* **description** is a optional description text enclosed in parentheses (i.e. `(This is the first exercise)`)
-* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and followed by an optional **tag** part)
+* **prefix** is a string composed of a letter followed by any number of letters, digits, dash or dot.  (i.e. `my-prefix`)
+* **sectioning** can be either a **numbered-sectioning** or a **wildcard-sectioning**
 
-*name*`:`*identifier*.
 
 Demonstration: Using [pandoc-listof-sample.md] as input gives output files in [pdf], [tex], [html], [epub], [md] and
 other formats.

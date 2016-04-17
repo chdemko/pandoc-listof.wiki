@@ -1,5 +1,14 @@
-Each paragraph containing a **listof-marker** will be replaced will be replaced by a list of link pointing to all `span` whose `id`
-is défined in the **listof-marker**
+Each paragraph containing only a **listof-marker** will be replaced by a list of links pointing to all `span` whose `id` is defined in the **listof-marker**
+
+The syntax for **listof-marker** is:
+
+[[images/listof-marker.png]]
+
+where:
+
+* **category** is a significant text (i.e. `Exercise`)
+* **description** is a optional description text enclosed in parentheses (i.e. `(This is the first exercise)`)
+* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and followed by an optional **tag** part)
 
 *name*`:`*identifier*.
 

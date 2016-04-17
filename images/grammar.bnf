@@ -1,17 +1,8 @@
-automatic-numbering ::= category ("(" description ")")? numbering-marker
+listof-marker ::= "{" prefix (":" sectioning)? "}"
 
-numbering-marker::= sectioning? "#" tag?
+sectioning::= numbered-sectioning | wildcard-sectioning
 
-sectioning::= hidden-sectioning visible-sectioning
+numbered-sectioning ::= digit ("." digit)*
 
-hidden-sectioning::= "_."*
+wildcard-sectioning ::= "#" ("." "#")*
 
-visible-sectioning::= "#."*
-
-tag::= (prefix ":")? name
-
-prefix::= identifier
-
-name ::= identifier
-
-identifier ::= letter (letter | digit | "-" | "_")*
