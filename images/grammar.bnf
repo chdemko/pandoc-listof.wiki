@@ -2,7 +2,7 @@ listof-marker ::= "{" prefix (":" sectioning)? "}"
 
 sectioning::= numbered-sectioning | wildcard-sectioning
 
-numbered-sectioning ::= digit ("." digit)*
+numbered-sectioning ::= digits ("." digits)*
 
 wildcard-sectioning ::= "#" ("." "#")*
 
