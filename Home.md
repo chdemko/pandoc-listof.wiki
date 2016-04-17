@@ -9,7 +9,113 @@ where:
 * **prefix** is a string composed of a letter followed by any number of letters, digits, dash or dot.  (i.e. `my-prefix`)
 * **sectioning** can be either a **numbered-sectioning** or a **wildcard-sectioning**
 
+[[images/sectioning.png]]
 
+If there is no **sectioning** part, the filter creates a list of links of all span whose identifier is prefixed by `prefix:`
+
+Thus
+
+~~~
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+
+{exercise}
+~~~
+
+will be rendered as
+
+~~~
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+
+-   [Exercise 1](#exercise:1)
+-   [Exercise 2](#exercise:2)
+-   [Exercise 3](#exercise:3)
+~~~
+
+A **numbered-sectioning** part is composed of a list of numbers separated by dots
+
+[[images/numbered-sectioning.png]]
+
+If a **numbered-sectioning** part is set, only spans belonging to that sectioning will be listed.
+
+Thus
+
+~~~
+List of exercises for the first section
+---------------------------------------
+
+{exercise:1}
+
+List of exercises for the second section
+---------------------------------------
+
+{exercise:2}
+
+First Section
+=============
+
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+Second Section
+=============
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+~~~
+
+will be rendered as
+
+~~~
+List of exercises for the first section
+---------------------------------------
+
+-   [Exercise 1](#exercise:1)
+
+List of exercises for the second section
+----------------------------------------
+
+-   [Exercise 2](#exercise:2)
+-   [Exercise 3](#exercise:3)
+
+First Section
+=============
+
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+Second Section
+==============
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+~~~
+
+
+If the sectioning part is a **numbered-sectio
 Demonstration: Using [pandoc-listof-sample.md] as input gives output files in [pdf], [tex], [html], [epub], [md] and
 other formats.
 

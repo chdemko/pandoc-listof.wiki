@@ -6,12 +6,53 @@ The syntax for **listof-marker** is:
 
 where:
 
-* **category** is a significant text (i.e. `Exercise`)
-* **description** is a optional description text enclosed in parentheses (i.e. `(This is the first exercise)`)
-* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and followed by an optional **tag** part)
+* **prefix** is a string composed of a letter followed by any number of letters, digits, dash or dot.  (i.e. `my-prefix`)
+* **sectioning** can be either a **numbered-sectioning** or a **wildcard-sectioning**
 
-*name*`:`*identifier*.
+[[images/sectioning.png]]
 
+If there is no **sectioning** part, the filter creates a list of links of all span whose identifier is prefixed by `prefix:`
+
+Thus
+
+~~~
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+
+{exercise}
+~~~
+
+will be rendered as
+
+~~~
+<span id="exercise:1">**Exercise 1**</span>
+
+This is the first exercise.
+
+<span id="exercise:2">**Exercise 2**</span>
+
+This is the second exercise.
+
+<span id="exercise:3">**Exercise 3**</span>
+
+-   [Exercise 1](#exercise:1)
+-   [Exercise 2](#exercise:2)
+-   [Exercise 3](#exercise:3)
+~~~
+
+A **numbered-sectioning** part is composed of a list of numbers separated by dots
+
+[[images/numbered-sectioning.png]]
+
+
+If the sectioning part is a **numbered-sectio
 Demonstration: Using [pandoc-listof-sample.md] as input gives output files in [pdf], [tex], [html], [epub], [md] and
 other formats.
 
