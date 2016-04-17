@@ -233,8 +233,8 @@ Example
 Demonstration: Using [pandoc-listof-sample.txt] as input gives output files in [pdf], [tex], [html], [epub] and other formats.
 
 [pandoc-listof-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-listof-sample.txt
-[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-numbering-sample.pdf
-[tex]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-numbering-sample.tex
-[html]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-numbering-sample.html
-[epub]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-numbering-sample.epub
+[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-listof-sample.pdf
+[tex]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-listof-sample.tex
+[html]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-listof-sample.html
+[epub]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-listof/images/pandoc-listof-sample.epub
 
